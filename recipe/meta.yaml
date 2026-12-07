@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-distro" %}
-{% set version = "0.66b3" %}
+{% set version = "0.67b1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_distro-{{ version }}.tar.gz
-  sha256: d9d37f7245b0b3c09f4c321029d7ef90fab30f4ef24a4fb7545d5c78f2461194
+  sha256: 52b5725da263f47236080f8388c931d9530f84e9dd9fbf54fc8f161b6c9da0cb
 
 build:
   noarch: python
@@ -22,7 +22,7 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation ==0.66b3
+    - opentelemetry-instrumentation ==0.67b1
     - opentelemetry-sdk ~=1.13
     # - opentelemetry-exporter-otlp ==1.30.0
     # - opentelemetry-exporter-otlp ==1.31.0
@@ -50,6 +50,7 @@ requirements:
     # - opentelemetry-exporter-otlp ==1.45.1
     # - opentelemetry-exporter-otlp ==1.45.2
     # - opentelemetry-exporter-otlp ==1.45.3
+    # - opentelemetry-exporter-otlp ==1.46.1
 
 test:
   imports:
